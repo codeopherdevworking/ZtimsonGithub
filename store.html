@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda - Ztimson</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+    <nav class="guitar-nav">
+        <div class="electric-guitar-body">
+            <div class="nav-container">
+                <div class="logo-container">
+                    <span class="logo">Ztimson</span>
+                </div>
+                <div class="nav-items">
+                    <a href="index.html" class="nav-link"><i class="bi bi-house"></i> Inicio</a>
+                    <a href="store.html" class="nav-link"><i class="bi bi-bag"></i> Tienda</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- OVERLAY -->
+    <div id="cartOverlay" class="cart-overlay"></div>
+
+    <!-- MAIN -->
+    <main class="store-main">
+        <div class="container">
+            <div class="store-header">
+                <h1>Tienda Oficial</h1>
+                <p>Merch exclusivo: polos y llaveros edición limitada.</p>
+            </div>
+            <div id="productsContainer" class="products-grid"></div>
+        </div>
+    </main>
+
+    <!-- CART DRAWER -->
+    <div id="cartPanel" class="cart-panel">
+        <div class="cart-header">
+            <h2><i class="bi bi-bag-fill"></i> Carrito</h2>
+            <button id="closeCartBtn" class="btn-close">✕</button>
+        </div>
+        <div id="cartItems" class="cart-items-list"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <strong id="cartTotal">$0.00</strong>
+            </div>
+            <button id="checkoutButton" class="btn btn-primary">
+                <i class="bi bi-credit-card"></i> Ir a Pagar
+            </button>
+            <button id="clearCartButton" class="btn btn-secondary">
+                Vaciar carrito
+            </button>
+        </div>
+    </div>
+
+    <!-- CHECKOUT FORM -->
+    <div id="checkoutForm" class="modal hidden">
+        <div class="modal-content">
+            <button id="backToCart" class="btn-close">✕</button>
+            <h2>Información de envío</h2>
+            <div class="checkout-form-group">
+                <input type="text" id="buyerName" placeholder="Nombre completo" required>
+                <input type="email" id="buyerEmail" placeholder="Email" required>
+                <input type="text" id="buyerAddress" placeholder="Dirección" required>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+                    <input type="text" id="buyerCity" placeholder="Ciudad" required>
+                    <input type="text" id="buyerZip" placeholder="CP" required>
+                </div>
+                <h3>Método de pago</h3>
+                <select id="paymentMethod">
+                    <option value="card">Tarjeta de crédito</option>
+                    <option value="paypal">PayPal</option>
+                </select>
+                <button id="submitOrder" class="btn btn-primary" type="button">
+                    Completar compra
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ORDER CONFIRMATION -->
+    <div id="orderConfirmation" class="modal hidden">
+        <div class="modal-content">
+            <i class="bi bi-check-circle" style="font-size:48px;color:var(--primary-gold);"></i>
+            <h2>¡Pedido recibido!</h2>
+            <p id="orderNumberText">Número: ZTM-000000</p>
+            <p>Te enviaremos un email con los detalles.</p>
+            <button id="closeConfirmation" class="btn btn-primary">Cerrar</button>
+        </div>
+    </div>
+
+    <!-- FLOATING CART BUTTON -->
+    <button id="cartToggleBtn" class="cart-toggle-btn">
+        <i class="bi bi-bag-fill"></i>
+        <span id="cartCountBadge" class="cart-badge">0</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
