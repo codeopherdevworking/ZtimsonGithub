@@ -11,48 +11,46 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 <body>
-    <!-- Electric Guitar Navigation -->
+    <!-- Electric Guitar Navigation - Integrated Pentagrama -->
     <nav class="guitar-nav" id="guitarNav">
-        <div class="electric-guitar-body">
-            <div class="guitar-glow"></div>
-            <div class="guitar-strings">
-                <div class="string"></div>
-                <div class="string"></div>
-                <div class="string"></div>
-                <div class="string"></div>
-                <div class="string"></div>
-                <div class="string"></div>
-            </div>
-            <div class="nav-container">
+        <div class="nav-integrated">
+            <!-- Logo con Clave de Sol -->
+            <div class="logo-section">
                 <div class="logo-container">
                     <span class="logo">Ztimson</span>
                     <div class="logo-glow"></div>
                 </div>
-                <div class="nav-items">
-                    <a href="#banda" class="nav-link">
-                        <i class="bi bi-music-note-beamed"></i> Banda
-                    </a>
-                    <a href="#presentaciones" class="nav-link">
-                        <i class="bi bi-calendar-event"></i> Presentaciones
-                    </a>
-                    <a href="#integrantes" class="nav-link">
-                        <i class="bi bi-people"></i> Integrantes
-                    </a>
-                    <a href="#videos" class="nav-link">
-                        <i class="bi bi-play-circle"></i> Videos
-                    </a>
-                    <a href="store.html" class="nav-link">
-                        <i class="bi bi-bag"></i> Tienda
-                    </a>
-                    <a href="#contacto" class="nav-link">
-                        <i class="bi bi-envelope"></i> Contacto
-                    </a>
-                </div>
+                <!-- Clave de Sol -->
+                <svg class="treble-clef" viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+                    <g stroke="#d4af37" stroke-width="3" fill="none" stroke-linecap="round">
+                        <!-- Clave de Sol simplificada -->
+                        <path d="M 50 30 Q 70 40 70 60 Q 70 80 50 85 Q 30 90 30 110 Q 30 130 50 135 Q 65 138 70 125"/>
+                        <circle cx="50" cy="160" r="8" fill="#d4af37"/>
+                        <circle cx="50" cy="180" r="8" fill="#d4af37"/>
+                    </g>
+                </svg>
             </div>
-            <div class="guitar-pickups">
-                <div class="pickup"></div>
-                <div class="pickup"></div>
-                <div class="pickup"></div>
+
+            <!-- Pentagrama con Nav Items integrados -->
+            <div class="pentagrama-integrated">
+                <svg class="pentagrama" viewBox="0 0 1200 120" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Líneas del pentagrama -->
+                    <line x1="0" y1="20" x2="1200" y2="20" stroke="#722f37" stroke-width="2"/>
+                    <line x1="0" y1="40" x2="1200" y2="40" stroke="#722f37" stroke-width="2"/>
+                    <line x1="0" y1="60" x2="1200" y2="60" stroke="#722f37" stroke-width="2"/>
+                    <line x1="0" y1="80" x2="1200" y2="80" stroke="#722f37" stroke-width="2"/>
+                    <line x1="0" y1="100" x2="1200" y2="100" stroke="#722f37" stroke-width="2"/>
+                </svg>
+
+                <!-- Nav Items distribuidos sobre pentagrama -->
+                <div class="nav-items-integrated">
+                    <a href="#banda" class="nav-link-integrated">Banda</a>
+                    <a href="#presentaciones" class="nav-link-integrated">Presentaciones</a>
+                    <a href="#integrantes" class="nav-link-integrated">Integrantes</a>
+                    <a href="#videos" class="nav-link-integrated">Galería</a>
+                    <a href="store.html" class="nav-link-integrated">Licania dark shop</a>
+                    <a href="#contacto" class="nav-link-integrated">Contactos</a>
+                </div>
             </div>
         </div>
     </nav>
@@ -80,6 +78,30 @@
             <i class="bi bi-youtube"></i>
             <span>VER VIDEO COMPLETO</span>
         </a>
+
+        <!-- Social Media Bubbles Section -->
+        <div class="social-bubbles-container">
+            <button class="social-toggle" id="socialToggle" title="Redes Sociales">
+                <i class="bi bi-share"></i>
+            </button>
+            <div class="social-bubbles-menu" id="socialMenu">
+                <a href="https://www.youtube.com/@ztimson" target="_blank" class="social-bubble youtube" title="YouTube">
+                    <i class="bi bi-youtube"></i>
+                </a>
+                <a href="https://www.instagram.com/ztimson" target="_blank" class="social-bubble instagram" title="Instagram">
+                    <i class="bi bi-instagram"></i>
+                </a>
+                <a href="https://www.facebook.com/ztimson" target="_blank" class="social-bubble facebook" title="Facebook">
+                    <i class="bi bi-facebook"></i>
+                </a>
+                <a href="https://www.tiktok.com/@ztimson" target="_blank" class="social-bubble tiktok" title="TikTok">
+                    <i class="bi bi-tiktok"></i>
+                </a>
+                <a href="https://open.spotify.com/artist/ztimson" target="_blank" class="social-bubble spotify" title="Spotify">
+                    <i class="bi bi-spotify"></i>
+                </a>
+            </div>
+        </div>
         
         <div class="scroll-indicator">
             <span>Scroll</span>
@@ -92,7 +114,7 @@
         <div class="container">
             <div class="tienda-mini">
                 <div class="tienda-mini-text">
-                    <strong>Tienda abierta</strong>
+                    <strong>Licania dark shop</strong>
                     <p>Polos exclusivos y llaveros — edición limitada.</p>
                 </div>
                 <div class="tienda-mini-cta">

@@ -10,6 +10,25 @@ if (guitarNav) {
     });
 }
 
+// Social Media Bubbles Toggle
+const socialToggle = document.getElementById('socialToggle');
+const socialMenu = document.getElementById('socialMenu');
+
+if (socialToggle && socialMenu) {
+    socialToggle.addEventListener('click', () => {
+        socialToggle.classList.toggle('active');
+        socialMenu.classList.toggle('active');
+    });
+
+    // Close menu when clicking outside
+    document.addEventListener('click', (e) => {
+        if (!e.target.closest('.social-bubbles-container')) {
+            socialToggle.classList.remove('active');
+            socialMenu.classList.remove('active');
+        }
+    });
+}
+
 // Smooth scroll for navigation links (only for in-page hash links)
 document.querySelectorAll('.nav-link').forEach(link => {
     link.addEventListener('click', (e) => {
